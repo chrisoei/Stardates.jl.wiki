@@ -1,7 +1,10 @@
+# Summary
 This package provides a way of representing an instants in time as years with fractional components.
 
 * Useful for mathematical analysis of time series that spans multiple years.
 * 2019.0 represents the start of 2019 in UTC. 2019.5 represents the exact middle of 2019 in UTC.
+
+# Examples
 
     $ julia
                    _
